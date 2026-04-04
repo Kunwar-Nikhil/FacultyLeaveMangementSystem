@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="gender_values">
+        <item>male</item>
+        <item>female</item>
+        <item>others</item>
+    </string-array>
+
+    <string-array name="department_values">
+        <item>cse</item>
+        <item>it</item>
+        <item>ece</item>
+    </string-array>
+</resources>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_dashboard"
+        android:icon="@drawable/ic_dashboard_24"
+        android:title="@string/dashboard" />
+    <item
+        android:id="@+id/nav_my_leaves"
+        android:icon="@drawable/ic_event_note_24"
+        android:title="@string/my_leaves" />
+    <item
+        android:id="@+id/nav_apply"
+        android:icon="@drawable/ic_add_circle_24"
+        android:title="@string/apply_leave" />
+    <item
+        android:id="@+id/nav_profile"
+        android:icon="@drawable/ic_person_24"
+        android:title="@string/profile" />
+</menu>

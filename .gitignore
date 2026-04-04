@@ -1,0 +1,45 @@
+## Dependencies
+node_modules/
+
+## Environment / secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.jks
+*.keystore
+
+## Logs / temp
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+coverage/
+dist/
+tmp/
+
+## OS
+.DS_Store
+Thumbs.db
+
+## IDE
+.idea/
+.idea-backup/
+.vscode/
+*.iml
+
+## Android build artifacts
+android-app/.gradle/
+android-app/build/
+android-app/local.properties
+android-app/captures/
+android-app/.idea/
+android-app/**/build/
+android-app/*.iml
+
+## Misc build outputs
+.gradle/
+out/
