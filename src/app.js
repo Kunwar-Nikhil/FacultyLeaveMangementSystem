@@ -1,6 +1,7 @@
 const express = require("express");
 const connectDB = require("./config/database");
 const ensureDefaultLeaveTypes = require("./config/seedLeaveTypes");
+const ensureDefaultDepartments = require("./config/seedDepartments");
 const app = express();
 const cookieParser = require("cookie-parser");
 require("dotenv").config();
@@ -40,9 +41,10 @@ connectDB()
   .then(async () => {
     console.log("Database connected");
     try {
+      await ensureDefaultDepartments();
       await ensureDefaultLeaveTypes();
     } catch (seedError) {
-      console.error("Leave type seed warning:", seedError.message);
+      console.error("Seed warning:", seedError.message);
     }
     app.listen(PORT, "0.0.0.0", () =>
       console.log(`Server listening on ${PORT}`)
