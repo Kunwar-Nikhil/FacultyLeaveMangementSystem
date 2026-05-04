@@ -5,3 +5,6 @@
 /build/
 /app/build/
 /captures/
+RELEASE_SECURITY_CHECKLIST.md/
+.env
+.env.example
